@@ -1,0 +1,1 @@
+Tudo sobre a build e o device
