@@ -2,6 +2,16 @@
 
 **Nível de Dificuldade:** 10/10
 
+### Team
+* Dayvson Silva
+* Rebeca Xavier
+* Mateus Preste
+* Yenin
+* Adriano Mourão
+
+### Professor:
+* Diogo
+
 ### Conceito
 
 Implementar uma funcionalidade de sistema que resume o conteúdo de notificações recebidas usando um Modelo de Linguagem Grande (LLM) rodando offline no dispositivo. O objetivo é aprimorar a experiência do usuário na central de notificações, oferecendo resumos inteligentes em vez de simples truncagens de texto, com foco total em desempenho e eficiência energética.
