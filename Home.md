@@ -12,6 +12,9 @@
 ### Professor:
 * Diogo
 
+### Project
+* Project [Link](https://github.com/users/userddssilva/projects/3)
+
 ### Conceito
 
 Implementar uma funcionalidade de sistema que resume o conteúdo de notificações recebidas usando um Modelo de Linguagem Grande (LLM) rodando offline no dispositivo. O objetivo é aprimorar a experiência do usuário na central de notificações, oferecendo resumos inteligentes em vez de simples truncagens de texto, com foco total em desempenho e eficiência energética.
