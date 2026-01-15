@@ -170,5 +170,7 @@ flags which include specified substring in either in the name, or description or
 path.
 mta@mta-550XDA:~/litert_test$ 
 
-
 ```
+# Portar LiteRT para Android.bp
+
+## Explorando a estrutura do arquivo Android.bp
