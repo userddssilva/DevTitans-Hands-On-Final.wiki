@@ -174,3 +174,5 @@ mta@mta-550XDA:~/litert_test$
 # Portar LiteRT para Android.bp
 
 ## Explorando a estrutura do arquivo Android.bp
+
+Referência 1 - [Formato do Arquivo `Android.bp`](https://android.googlesource.com/platform/build/soong/+/master/README.md)
