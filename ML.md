@@ -171,6 +171,23 @@ path.
 mta@mta-550XDA:~/litert_test$ 
 
 ```
+
+## Construção e Execução no ambiente Android
+
+Para conseguir compilar o binário para android é preciso instalar o NDK r28B ou mais recente.
+
+* Fazer o download em : (https://developer.android.com/ndk/downloads?hl=pt-br#stable-downloads)
+* Extrair o `.zip` em alguma pasta que você pode criar.
+* Fazer o `ANDROID_NDK_HOME` apontar para o diretório do NDK baixado: `export ANDROID_NDK_HOME=/home/mta/AndroidNDK/android-ndk-r29`
+* Verifcando: `ls $ANDROID_NDK_HOME`
+```c
+mta@mta-550XDA:~$ ls $ANDROID_NDK_HOME
+build         ndk-build  ndk-stack  NOTICE.toolchain  README.md     source.properties  wrap.sh
+CHANGELOG.md  ndk-gdb    ndk-which  prebuilt          shader-tools  sources
+meta          ndk-lldb   NOTICE     python-packages   simpleperf    toolchains
+mta@mta-550XDA:~$ 
+```
+
 # Portar LiteRT para Android.bp
 
 ## Explorando a estrutura do arquivo Android.bp
