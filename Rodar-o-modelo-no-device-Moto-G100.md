@@ -232,7 +232,7 @@ export MODEL_PATH="/caminho/no_pc/para/modelo.litertlm"
 
 #### 2) Compile o binário para Android (arm64)
 ```bash
-bazel build --config=android_arm64 //runtime/engine:litert_lm_main
+bazelisk build --config=android_arm64 //runtime/engine:litert_lm_main
 ```
 
 Isso vai gerar o binário em algo como `bazel-bin/runtime/engine/litert_lm_main`.
