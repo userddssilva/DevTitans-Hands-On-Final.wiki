@@ -271,6 +271,46 @@ adb shell LD_LIBRARY_PATH=$DEVICE_FOLDER \
   --model_path=$DEVICE_FOLDER/model.litertlm
 ```
 
+## Erros
+
+### Quebra de string por espaço
+
+Aqui é passado um input prompt que, por sua vez, é quebrado na primeira palavra, ocasionando confusão no modelo.
+
+```shell
+┌🤘-🐧dayvson-silva@ 💻 a62-liv - 🧱 Telegram Desktop
+└🤘-> adb shell LD_LIBRARY_PATH=$DEVICE_FOLDER     $DEVICE_FOLDER/litert_lm_main     --backend=gpu     --model_path=$DEVICE_FOLDER/model.litertlm --input_prompt="Explique o que é o LiteRT-LM"
+VERBOSE: [third_party/odml/litert/litert/runtime/accelerators/gpu/ml_drift_delegate_create.cc:71] User provided gpu options found.
+INFO: Loaded OpenCL library with dlopen.
+I0000 00:00:1768184141.808576    5123 delegate_kernel.cc:243] Total 81 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184141.808779    5123 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (5279600 B) at /data/local/tmp//model.litertlm_13803738599436253266.bin
+I0000 00:00:1768184141.940191    5123 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+I0000 00:00:1768184142.053359    5123 delegate_kernel.cc:243] Total 80 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184142.053497    5123 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (4325136 B) at /data/local/tmp//model.litertlm_7420409379129861150.bin
+I0000 00:00:1768184142.163834    5123 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+I0000 00:00:1768184142.233194    5123 delegate_kernel.cc:243] Total 80 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184142.233312    5123 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (4684488 B) at /data/local/tmp//model.litertlm_6049359437374066790.bin
+I0000 00:00:1768184142.369540    5123 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+input_prompt: Explique
+INFO: Loaded OpenCL library with dlopen.
+Por favor, explique **o quê** você quer que eu explique? Eu preciso saber o tópico para poder te ajudar. 😊
+
+Por exemplo, você pode perguntar sobre:
+
+* **Um conceito específico:** "Explique a teoria da relatividade."
+* **Um tópico específico:** "Explique a Revolução Frances."
+* **Um problema específico:** "Explique por que estou tendo dificuldades com matemática."
+* **Uma ideia específica:** "Explique o significado da palavra 'empatia'."
+* **Um assunto específico:** "Explique como funciona a inteligência artificial."
+
+Quanto mais detalhes você me der, melhor posso te explicar! 😉
+
+Estou pronto para ajudar quando você me disser o que quer que eu explique. Basta me dizer!
+```
+
 ---
 
 ### O que pode estar te confundindo (importante)
