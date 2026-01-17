@@ -1,10 +1,6 @@
-# Conversa sobre LiteRT-LM
+# LiteRT-LM
 
-## Pergunta 1: Leitura do README
-
-**Usuário:** Oi chat, leia este readme por favor https://github.com/google-ai-edge/LiteRT-LM?tab=readme-ov-file
-
-**Assistente:**
+## README
 
 ### Resumo do README do **LiteRT-LM**
 
@@ -96,15 +92,7 @@ Há exemplos de:
 
 ---
 
-Se você me disser **o que você quer fazer** (ex.: rodar no Windows com GPU, rodar no Android via NPU, ou integrar via API C++/Kotlin), eu te passo um passo-a-passo bem direto só para esse cenário.
-
----
-
-## Pergunta 2: O que é litert_lm_main e $MODEL_PATH
-
-**Usuário:** o que é o litert_lm_main e o $MODEL_PATH
-
-**Assistente:**
+## O que é litert_lm_main e $MODEL_PATH
 
 ### O que é `litert_lm_main`
 `litert_lm_main` é um **executável de demonstração (CLI)** que vem no repositório e serve para **rodar e avaliar** um modelo `.litertlm` usando a API/engine do LiteRT-LM.
@@ -138,18 +126,9 @@ No Windows (PowerShell) aparece como:
 - `--model_path` é o **argumento real** do programa.
 - `$MODEL_PATH` é só uma forma conveniente de não digitar o caminho completo toda hora.
 
-Se você me disser seu sistema (Windows / macOS / Linux / Android via `adb`), eu te dou o comando exato do seu caso com um exemplo de caminho real.
-
 ---
 
-## Pergunta 3: Variável já definida e download do modelo
-
-**Usuário:** mas eu ja devo ter o essa variavel definida antes no meu SO e tenho que baixar o modelo, isso nao ficou claro
-
-**Assistente:**
-
-Boa pergunta — *e não, você não tem essa variável definida no seu SO*.  
-O README **não explica isso claramente**, então vamos deixar 100% explícito:
+## Pergunta 3: Definição de $MODEL_PATH e download do modelo
 
 ### ✔️ 1. Você **NÃO** tem `$MODEL_PATH` definido por padrão  
 Essa variável **não existe** no seu sistema.  
@@ -168,6 +147,8 @@ O executável precisa de um arquivo **`.litertlm`**.
 Você baixa da seção do README chamada **Supported Models and Performance**.
 
 Os downloads ficam nos links tipo **"Download"** ao lado dos modelos:
+
+-Link: [https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main)
 
 - Gemma3-1B  
 - Gemma-3n-E2B  
@@ -218,23 +199,7 @@ litert_lm_main --backend=cpu --model_path="/caminho/para/gemma3-1b.litertlm"
 
 ---
 
-Se você quiser, posso te guiar:
-
-- passo‑a‑passo no seu sistema (Windows? Linux? macOS?)  
-- instalar o `lit` CLI  
-- baixar o modelo  
-- rodar GPU/CPU  
-- testar com prompt  
-
-Só me diga seu sistema operacional.
-
----
-
-## Pergunta 4: Tentando colocar no Android
-
-**Usuário:** sim estou tentando colocar no android
-
-**Assistente:**
+## Tentando colocar no Android
 
 ### No Android: você precisa **baixar o `.litertlm` no seu PC** e **enviar pro aparelho**
 No fluxo do README, o Android **não baixa o modelo sozinho**. Você:
@@ -308,10 +273,3 @@ adb shell LD_LIBRARY_PATH=$DEVICE_FOLDER \
 - `MODEL_PATH` = caminho do modelo **no PC**
 - `$DEVICE_FOLDER/model.litertlm` = caminho do modelo **no Android**
 - Você não precisa definir variável nenhuma no Android; pode passar o caminho direto.
-
----
-
-### Para eu te orientar sem tentativa-e-erro
-1) Seu PC é **Windows / macOS / Linux**?  
-2) Seu Android é **arm64** (quase sempre é) e você quer rodar **CPU ou GPU**?  
-3) Você já tem o `*.litertlm` baixado? Se sim, qual o nome/tamanho aproximado?
