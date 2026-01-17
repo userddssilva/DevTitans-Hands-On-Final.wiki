@@ -221,6 +221,8 @@ No fluxo do README, o Android **não baixa o modelo sozinho**. Você:
 - ter um modelo `*.litertlm` baixado no PC
   - Link para download: [https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main)
 - (se for compilar) ter NDK r28b+ e Bazel/Bazelisk
+  - (Como instalar o NDK)[how-to-install-ndk]
+  - (Como o instalar o Bazelisk)[how-to-install-bazelisk]
 
 #### 1) No seu PC: aponte pro modelo baixado
 No Linux/macOS:
