@@ -148,7 +148,7 @@ Você baixa da seção do README chamada **Supported Models and Performance**.
 
 Os downloads ficam nos links tipo **"Download"** ao lado dos modelos:
 
--Link: [https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main)
+- Link: [https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main)
 
 - Gemma3-1B  
 - Gemma-3n-E2B  
@@ -199,7 +199,7 @@ litert_lm_main --backend=cpu --model_path="/caminho/para/gemma3-1b.litertlm"
 
 ---
 
-## Tentando colocar no Android
+## Rodando o .litertlm colocar no Android Nio (Moto G100)
 
 ### No Android: você precisa **baixar o `.litertlm` no seu PC** e **enviar pro aparelho**
 No fluxo do README, o Android **não baixa o modelo sozinho**. Você:
@@ -217,7 +217,9 @@ No fluxo do README, o Android **não baixa o modelo sozinho**. Você:
 
 #### 0) Pré-requisitos
 - ter `adb` funcionando e o device aparecendo em `adb devices`
+  - `sudo apt install adb # if you don't have it, install`
 - ter um modelo `*.litertlm` baixado no PC
+  - Link para download: [https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main](https://huggingface.co/google/gemma-3n-E2B-it-litert-lm/tree/main)
 - (se for compilar) ter NDK r28b+ e Bazel/Bazelisk
 
 #### 1) No seu PC: aponte pro modelo baixado
