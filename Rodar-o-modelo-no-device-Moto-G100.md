@@ -311,6 +311,40 @@ Quanto mais detalhes você me der, melhor posso te explicar! 😉
 Estou pronto para ajudar quando você me disser o que quer que eu explique. Basta me dizer!
 ```
 
+Para corrigir isto execute o comando como:
+
+```shell
+┌🤘-🐧dayvson-silva@ 💻 a62-liv - 🧱 Telegram Desktop
+└🤘-> adb shell "LD_LIBRARY_PATH=$DEVICE_FOLDER $DEVICE_FOLDER/litert_lm_main \
+  --backend=gpu \
+  --model_path=$DEVICE_FOLDER/model.litertlm \
+  --input_prompt \"Explique o que é benchmark\""
+VERBOSE: [third_party/odml/litert/litert/runtime/accelerators/gpu/ml_drift_delegate_create.cc:71] User provided gpu options found.
+INFO: Loaded OpenCL library with dlopen.
+I0000 00:00:1768184915.886460    5818 delegate_kernel.cc:243] Total 81 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184915.886549    5818 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (5279600 B) at /data/local/tmp//model.litertlm_13803738599436253266.bin
+I0000 00:00:1768184916.036098    5818 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+I0000 00:00:1768184916.146900    5818 delegate_kernel.cc:243] Total 80 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184916.147019    5818 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (4325136 B) at /data/local/tmp//model.litertlm_7420409379129861150.bin
+I0000 00:00:1768184916.277462    5818 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+I0000 00:00:1768184916.345837    5818 delegate_kernel.cc:243] Total 80 external tensors are used for delegate inputs and outputs
+I0000 00:00:1768184916.345955    5818 delegate_kernel.cc:630] Initializing OpenCL-based API from serialized data.
+INFO: Found serialized data for model model.litertlm (4684488 B) at /data/local/tmp//model.litertlm_6049359437374066790.bin
+I0000 00:00:1768184916.494366    5818 delegate_kernel.cc:536] Initialized InferenceContext from serialized data.
+input_prompt: Explique o que é benchmark
+INFO: Loaded OpenCL library with dlopen.
+## Benchmark Explicado: Medindo e Comparando Desempenho
+
+Benchmark, traduzido literalmente como "referência", é uma ferramenta utilizada para **avali o desempenho de um produto, serviço ou processo em relação a outros similares**. Em outras palavras, é uma comparação objet e padronizada para determinar onde você está em relação à concorrência ou aos melhores exemplos do mercado.
+
+Imagine que você está tentando melhorar a eficiência de uma fábrica. Você pode usar um benchmark para comparar o desempenho da sua fábrica com fábricas similares em termos de produção por hora, custo por unidade, tempo de ciclo, qualidade dos produtos, entre outros. Isso ajuda a identificar áreas onde você está atrás e onde pode implementar melhorias.
+
+**Em termos mais simples, um benchmark responde às seguintes perguntas:**
+
+```
+
 ---
 
 ### O que pode estar te confundindo (importante)
