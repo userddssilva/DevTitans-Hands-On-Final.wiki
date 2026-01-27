@@ -308,9 +308,6 @@ public static final String NOTIFICATION_SUMMARIZER_SERVICE = "notification_summa
 INotificationSummarizer summarizer = INotificationSummarizer.Stub.asInterface(
     ServiceManager.getService(Context.NOTIFICATION_SUMMARIZER_SERVICE)
 );
-```
-
-**💡 Print sugerido:** Screenshot mostrando a constante adicionada no contexto de outras constantes de serviço (`NOTIFICATION_SERVICE`, etc).
 
 ---
 
@@ -341,11 +338,7 @@ Compile apenas os módulos necessários:
 m framework services
 ```
 
-**Tempo estimado:** 10-30 minutos dependendo do hardware e se é a primeira compilação ou incremental.
-
 ### Detalhes Técnicos
-
-**Compilação incremental:** O comando `m` detecta automaticamente quais módulos foram modificados e recompila apenas o necessário, economizando tempo.
 
 **Módulos compilados:**
 - `framework`: Inclui o AIDL (`INotificationSummarizer.aidl`) e a constante em `Context.java`
@@ -355,7 +348,6 @@ m framework services
 - `out/target/common/obj/JAVA_LIBRARIES/framework_intermediates/classes.jar` - Contém a interface AIDL compilada
 - `out/target/product/<device>/system/framework/services.jar` - Contém o serviço compilado
 
-**Verificação de erros:** O build system exibirá erros de compilação se houver problemas de sintaxe ou dependências faltantes. Erros comuns incluem imports ausentes ou tipos incompatíveis.
 
 ---
 
@@ -377,16 +369,6 @@ adb remount
 adb sync
 adb reboot
 ```
-
-**Detalhes:**
-- `adb root`: Reinicia o daemon ADB com privilégios root
-- `adb remount`: Remonta as partições do sistema como leitura/escrita
-- `adb sync`: Sincroniza todos os arquivos modificados em `out/` para o dispositivo
-- `adb reboot`: Reinicia o dispositivo para carregar o novo código
-
-**Tempo de reinicialização:** 1-3 minutos
-
-**💡 Print sugerido:** Screenshot do terminal durante o processo de `adb sync` mostrando os arquivos sendo transferidos.
 
 ### 6.2 Verificação do Serviço
 
@@ -424,7 +406,7 @@ NotificationSummarizer: NotificationSummarizerService started
 
 Se as mensagens aparecerem, o serviço foi inicializado com sucesso durante o boot.
 
-**💡 Print sugerido:** Screenshot do logcat mostrando as mensagens de inicialização do serviço.
+** !!!Print:** Screenshot do logcat mostrando as mensagens de inicialização do serviço.
 
 ### 6.4 Verificação do SystemServer
 
@@ -463,50 +445,3 @@ Se houver erro, uma linha `reportWtf` aparecerá com o stacktrace.
    - Adicionada constante: `NOTIFICATION_SUMMARIZER_SERVICE`
 
 ---
-
-## Checklist de Validação
-
-Após concluir todos os passos, verifique:
-
-- [ ] Arquivo `INotificationSummarizer.aidl` criado no caminho correto
-- [ ] Arquivo `NotificationSummarizerService.java` criado no caminho correto
-- [ ] Import adicionado em `SystemServer.java`
-- [ ] Código de registro adicionado em `SystemServer.java`
-- [ ] Constante adicionada em `Context.java`
-- [ ] Compilação (`m framework services`) concluída sem erros
-- [ ] `adb sync` executado com sucesso
-- [ ] Dispositivo reiniciado
-- [ ] Comando `service check notification_summarizer` retorna "found"
-- [ ] Logs mostram mensagens de criação e início do serviço
-
----
-
-## Troubleshooting
-
-### Erro: "Package android.app does not exist"
-
-**Causa:** O AIDL não foi compilado corretamente ou o framework não foi incluído no build.
-
-**Solução:** Recompilar apenas o framework: `m framework`
-
-### Erro: "Cannot find symbol: class NotificationSummarizerService"
-
-**Causa:** O serviço não foi compilado no módulo services.
-
-**Solução:** Verificar que o arquivo está no caminho correto e recompilar: `m services`
-
-### Serviço retorna "not found"
-
-**Causa:** Código de registro não foi executado ou `adb sync` não transferiu os arquivos.
-
-**Solução:**
-1. Verificar logs: `adb logcat -d | grep SystemServer`
-2. Recompilar e reinstalar: `m framework services && adb sync && adb reboot`
-
----
-
-## Próximos Passos
-
-Com a estrutura base implementada e validada, prossiga para:
-
-- **[[04-Integração-com-NotificationManagerService.md](https://claude.ai/chat/04-Integra%C3%A7%C3%A3o-com-NotificationManagerService.md)](04-Integração-com-NotificationManagerService.md)** - Modificação do fluxo de notificações para chamar o serviço de resumo
