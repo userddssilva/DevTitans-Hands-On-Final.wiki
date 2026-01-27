@@ -17,7 +17,7 @@ Durante a análise do `NotificationManagerService`, foram identificadas duas abo
 
 **Decisão tomada: Modificação Direta (Opção B)**
 
-A escolha pela modificação direta foi motivada pelo prazo restrito do MVP. Embora resulte em maior acoplamento de código, esta abordagem permite implementação em aproximadamente 1 dia, contra 2-3 dias necessários para desenvolver toda a infraestrutura de listeners. O código adicionado é isolado em blocos comentados, facilitando eventual refatoração futura para uma arquitetura baseada em listeners.
+A escolha pela modificação direta foi motivada pelo prazo do MVP. Embora resulte em maior acoplamento de código, esta abordagem permite implementação mais simples. O código adicionado é isolado em blocos comentados, facilitando eventual refatoração futura para uma arquitetura baseada em listeners.
 
 ---
 
