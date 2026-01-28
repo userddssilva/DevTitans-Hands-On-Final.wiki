@@ -388,7 +388,7 @@ Service notification_summarizer: found
 - Compilação falhou silenciosamente
 - `adb sync` não transferiu os arquivos (verificar `adb remount`)
 
-**!!! Print:** Screenshot do terminal mostrando o output `Service notification_summarizer: found`.
+**!!PRINTTTTT!!!!!!!!!!!!!**
 
 ### 6.3 Verificação dos Logs
 
