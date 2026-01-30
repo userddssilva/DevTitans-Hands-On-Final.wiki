@@ -1,8 +1,6 @@
-> As descrições seguem um padrão técnico adequado para documentação de projetos AOSP, focando em dependências, ferramentas de build e integração de baixo nível.
+# Build do LineageOS 21 (Android 14) para o **Moto G100** (codename: **nio**)
 
-# Guia (genérico) — Build do LineageOS 21 (Android 14) para o **Moto G100** (codename: **nio**)
-
-> Nota importante: eu **não tenho acesso ao seu histórico completo de conversas anteriores** nesta janela. Então este arquivo é um **roteiro genérico e completo** para compilar o LineageOS 21 para o Moto G100 a partir dos repositórios do Lineage. Se você colar aqui os **nomes exatos dos seus repositórios** (device/vendor/kernel), **branchs** e **erros de build**, eu adapto o passo a passo ao seu caso.
+> Então este arquivo é um **roteiro genérico e completo** para compilar o LineageOS 21 para o Moto G100 a partir dos repositórios do Lineage.
 
 ## 0) Premissas / antes de começar
 
@@ -143,7 +141,7 @@ source build/envsetup.sh
 ### 5.1 Selecionar o alvo (lunch)
 
 ```bash
-lunch lineage_nio-userdebug
+breakfast nio
 ```
 
 Se o alvo não aparecer:
@@ -155,7 +153,7 @@ Se o alvo não aparecer:
 Build “padrão LOS”:
 
 ```bash
-mka bacon
+brunch nio
 ```
 
 O zip final geralmente aparece em algo como:
@@ -253,14 +251,3 @@ Isso é altamente específico do aparelho/árvore — siga as instruções do ma
 - [ ] `mka bacon`
 - [ ] zip gerado em `out/target/product/nio/`
 - [ ] método de instalação validado (recovery/fastbootd)
-
-## 10) O que eu preciso de você para deixar este guia “exatamente igual ao seu histórico”
-
-Cole aqui (pode ser em partes):
-
-1. O nome/URL dos seus repos `device`, `kernel` e `vendor` (ou o conteúdo do seu `local_manifest`).
-2. O resultado de `lunch` (lista ou o produto que você usa).
-3. Qual ROM/firmware base você está usando no aparelho (Android 12/13/14, build da Motorola etc.).
-4. Se você pretende instalar via **Lineage Recovery**, **TWRP**, ou **fastboot**.
-
-Com isso eu ajusto o markdown para ficar 100% alinhado ao seu setup.
