@@ -249,7 +249,7 @@ Isso é altamente específico do aparelho/árvore — siga as instruções do ma
 - [ ] `device/motorola/nio`, `kernel/...`, `vendor/motorola/nio` presentes e na branch certa
 - [ ] blobs extraídos/baixados com sucesso
 - [ ] `source build/envsetup.sh`
-- [ ] `lunch lineage_nio-userdebug`
-- [ ] `mka bacon`
+- [ ] `breakfast nio`
+- [ ] `brunch nio`
 - [ ] zip gerado em `out/target/product/nio/`
 - [ ] método de instalação validado (recovery/fastbootd)
