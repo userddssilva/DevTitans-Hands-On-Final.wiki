@@ -1,5 +1,9 @@
 # LiteRT-LM
 
+> Author: @Dayvson Silva
+>
+> Date: 29/01/2026
+
 ## README
 
 ### Resumo do README do **LiteRT-LM**
