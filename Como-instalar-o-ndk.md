@@ -1,5 +1,9 @@
 # Tutorial: Instalando o Android NDK no Linux com sdkmanager
 
+> Author: @Dayvson Silva
+>
+> Date: 29/01/2026
+
 Este tutorial mostra passo a passo como:
 
 - Configurar as **Command Line Tools** do Android no Linux.
