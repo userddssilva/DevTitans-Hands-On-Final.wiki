@@ -1,4 +1,6 @@
-Author: @Dayvson Silva
+> Author: @Dayvson Silva
+> Date: 29/01/2026
+
 Este documento resume, em formato de explicação e com foco nos **principais erros**, a experiência de compilar e instalar uma build **LineageOS 21 (Android 14)** feita pelo próprio usuário no **Motorola Moto G100 (codename: `nio`)**.
 
 ## Contexto
