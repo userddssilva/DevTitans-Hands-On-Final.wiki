@@ -1,6 +1,8 @@
 # Build do LineageOS 21 (Android 14) para o **Moto G100** (codename: **nio**)
 
-> Então este arquivo é um **roteiro genérico e completo** para compilar o LineageOS 21 para o Moto G100 a partir dos repositórios do Lineage.
+> Author: @Dayvson Silva
+>
+> Date: 29/01/2026
 
 ## 0) Premissas / antes de começar
 
