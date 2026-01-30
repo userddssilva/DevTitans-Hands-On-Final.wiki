@@ -4,6 +4,8 @@
 
 Este documento resume, em formato de explicação e com foco nos **principais erros**, a experiência de compilar e instalar uma build **LineageOS 21 (Android 14)** feita pelo próprio usuário no **Motorola Moto G100 (codename: `nio`)**.
 
+> Os errors ocorreram principalmente por flash primeiro o device com versão 16 do Android e depois executar o comando de extract para o Android 14.
+
 ## Contexto
 O objetivo era:
 
