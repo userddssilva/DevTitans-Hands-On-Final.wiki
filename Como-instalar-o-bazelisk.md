@@ -1,5 +1,9 @@
 # Tutorial: Como instalar o Bazelisk no Linux
 
+> Author: @Dayvson Silva
+>
+> Date: 29/01/2026
+
 O **Bazelisk** é um “wrapper” do Bazel que baixa e usa automaticamente a versão correta do Bazel (com base no seu projeto). No Linux, a forma mais comum é baixar o binário e colocá-lo no `PATH`.
 
 ## Opção 1) Instalar via binário (recomendado)
