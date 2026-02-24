@@ -74,3 +74,6 @@ No seu `NotificationListenerService` ou Hook de sistema:
 - **Ver logs em tempo real**: `adb logcat | grep -E "LiteRt|NotificationSummary"`
 - **Verificar permissões SELinux**: `adb shell ls -lZ /data/litert`
 - **Testar binário manualmente**: `adb shell /system/bin/litert_lm_main --backend=cpu --model_path=... --input_prompt="Teste"`
+
+## 5. Diagrama
+<img width="1928" height="1200" alt="litert-package" src="https://github.com/user-attachments/assets/fc5b3de4-b9be-4308-8cd6-d8574bb1ec3c" />
