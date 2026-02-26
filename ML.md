@@ -1,5 +1,10 @@
 # Explorando o LiteRT-LM
 
+> Author: @matheus Tenazor
+>
+> Date: 05/12/2025
+
+
 Link: [Repositório Github](https://github.com/google-ai-edge/LiteRT-LM)
 
 ## Construção e Execução no ambiente linux
