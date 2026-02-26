@@ -1,5 +1,9 @@
 # Tutorial: Implementação do LiteRt (Gemma) no SystemUI (Android 14)
 
+> Author: @Dayvson Silva
+>
+> Date: 29/01/2026
+
 Este guia detalha a criação do pacote `com.android.systemui.litert` para integrar resumos de notificações em tempo real utilizando o modelo Gemma via LiteRt (TensorFlow Lite) rodando localmente no dispositivo.
 
 ---
